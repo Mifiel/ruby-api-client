@@ -83,6 +83,12 @@ class FakeMifiel < Sinatra::Base # rubocop:disable Metrics/ClassLength
     ).to_json
   end
 
+  get '/api/v1/documents/:id' do
+    content_type :json
+    status 200
+    document(id: params[:id]).to_json
+  end
+
   get '/api/v1/documents/:id/file' do
     status 200
     'some-pdf-formatted-string'

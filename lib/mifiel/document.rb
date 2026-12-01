@@ -5,7 +5,6 @@ require 'api-auth'
 
 module Mifiel
   class Document < Mifiel::Base
-    get :all, '/documents'
     get :find, '/documents/:id'
 
     get :raw_file, '/documents/:id/file', plain: true
@@ -18,7 +17,7 @@ module Mifiel
 
     get :raw_xml, '/documents/:id/xml', plain: true
 
-    put :save, '/documents/:id'
+    patch :save, '/documents/:id'
     delete :delete, '/documents/:id'
     post :create_from_template, '/templates/:template_id/generate_document', timeout: 60
     post :create_many_from_template, '/templates/:template_id/generate_documents', timeout: 60
