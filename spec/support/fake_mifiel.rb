@@ -3,6 +3,9 @@
 require 'sinatra/base'
 
 class FakeMifiel < Sinatra::Base # rubocop:disable Metrics/ClassLength
+  # WebMock sends Host: app.mifiel.com. Sinatra's development host check only allows localhost.
+  set :host_authorization, { permitted_hosts: ['.mifiel.com'] }
+
   get '/api/v1/keys' do
     content_type :json
     status 200
