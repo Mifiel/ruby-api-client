@@ -68,7 +68,7 @@ describe Mifiel::Document do
   end
 
   describe 'working with a document' do
-    let!(:document) { described_class.all.first }
+    let!(:document) { described_class.find('doc-id') }
 
     describe '#raw_file' do
       let(:document_content) { 'some-pdf-formatted-string' }

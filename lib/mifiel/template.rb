@@ -4,7 +4,7 @@ module Mifiel
   class Template < Mifiel::Base
     get :all, '/templates'
     get :find, '/templates/:id'
-    put :save, '/templates/:id'
+    patch :save, '/templates/:id'
     post :create, '/templates'
     delete :delete, '/templates/:id'
     get :fields, '/templates/:id/fields'
