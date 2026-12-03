@@ -26,6 +26,7 @@ describe Mifiel::Template do
     let!(:template) { described_class.find(template_id) }
 
     it_behaves_like 'a valid template'
+
     it { expect(template.id).to eq(template_id) }
   end
 
