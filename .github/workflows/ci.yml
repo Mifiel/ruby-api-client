@@ -10,6 +10,17 @@ permissions:
   contents: read
 
 jobs:
+  rubocop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+      - name: RuboCop
+        run: bundle exec rubocop
+
   test:
     runs-on: ubuntu-latest
     strategy:
@@ -29,7 +40,5 @@ jobs:
           bundler-cache: true
       - name: Create tmp dir
         run: mkdir -p tmp
-      - name: RuboCop
-        run: bundle exec rubocop
       - name: RSpec
         run: bundle exec rspec
