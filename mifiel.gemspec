@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.authors       = ['Genaro Madrid']
   spec.email         = ['genmadrid@gmail.com']
   spec.summary       = 'Ruby SDK for mifiel.com.'
-  spec.homepage      = 'https://www.mifiel.com'
+  spec.homepage      = 'https://github.com/Mifiel/ruby-api-client'
   spec.license       = 'MIT'
 
   spec.files         = `git ls-files -z`.split("\x0")
@@ -24,5 +24,8 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'api-auth', '~> 2.0'
   spec.add_dependency 'flexirest', '~> 1.6'
 
+  spec.metadata['homepage_uri'] = 'https://github.com/Mifiel/ruby-api-client'
+  spec.metadata['source_code_uri'] = 'https://github.com/Mifiel/ruby-api-client'
+  spec.metadata['changelog_uri'] = 'https://github.com/Mifiel/ruby-api-client/blob/main/CHANGELOG.md'
   spec.metadata['rubygems_mfa_required'] = 'true'
 end
