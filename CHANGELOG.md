@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.1](https://github.com/Mifiel/ruby-api-client/compare/v2.1.0...v2.1.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* PATCH document and template updates ([#24](https://github.com/Mifiel/ruby-api-client/issues/24)) ([94a81f8](https://github.com/Mifiel/ruby-api-client/commit/94a81f8a979671e504ef02ebb308f1f95d411d66))
+
 ## v2.1.0 - 2026-10-11
 
 - Add account-level webhook subscriptions and queued or instant triggering.
