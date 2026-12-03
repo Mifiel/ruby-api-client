@@ -24,6 +24,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'api-auth', '~> 2.0'
   spec.add_dependency 'flexirest', '~> 1.6'
 
+  spec.metadata['allowed_push_host'] = 'https://rubygems.org'
   spec.metadata['homepage_uri'] = 'https://github.com/Mifiel/ruby-api-client'
   spec.metadata['source_code_uri'] = 'https://github.com/Mifiel/ruby-api-client'
   spec.metadata['changelog_uri'] = 'https://github.com/Mifiel/ruby-api-client/blob/main/CHANGELOG.md'
