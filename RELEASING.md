@@ -51,7 +51,7 @@ Pip, Mifiel's release-preparer bot, opens the release PR. This repo has no relea
 git tag -s vX.Y.Z -m "mifiel X.Y.Z" && git push origin vX.Y.Z
 ```
 
-Tag signing is enforced by the organization tag ruleset, which blocks unsigned tags. The publish workflow checks a `vMAJOR.MINOR.PATCH` tag (`v[0-9]+.[0-9]+.[0-9]+`), that it matches `Mifiel::VERSION`, and that the tagged commit is an ancestor of the default branch. It does not call the GitHub API to verify the signature.
+The organization tag ruleset restricts who can create, move, or delete `v*` tags. It does not verify tag signatures, and the publish workflow does not check them. Signing release tags with `git tag -s` is a process step. The publish workflow checks a `vMAJOR.MINOR.PATCH` tag (`v[0-9]+.[0-9]+.[0-9]+`), that it matches `Mifiel::VERSION`, and that the tagged commit is an ancestor of the default branch.
 
 3. Approve the `release` environment deployment.
 4. Confirm the version on RubyGems.
